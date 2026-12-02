@@ -1,6 +1,9 @@
 # FloodHospitalization
 Here are core codes of study:
 Yang, Z., Huang, W., McKenzie, J. E., Xu, R., Yu, P., Wu, Y., Liu, Y., Wen, B., Zhang, Y., Yu, W., Ye, T., Zhang, Y., Ju, K., Hales, S., Coelho, M. de S. Z. S., Matus, P., Tantrakarnapa, K., Guo, Y. L., Kliengchuay, W., … Li, S. (2025). Hospitalization risks associated with floods in a multi-country study. Nature Water, 1–10. https://doi.org/10.1038/s44221-025-00425-8
+
+**Interactive summary:** explore the study's results on the web at https://zhengyueddy.github.io/FloodHospitalization/
+
 # Relevant studies
 - Mortality risks associated with floods in 761 communities worldwide: Time series study. BMJ, e075081. https://doi.org/10.1136/bmj-2023-075081
 - The association of adverse birth outcomes with flood exposure before and during pregnancy in Australia: A cohort study. The Lancet Planetary Health, 8(8), e554–e563. https://doi.org/10.1016/S2542-5196(24)00142-6
