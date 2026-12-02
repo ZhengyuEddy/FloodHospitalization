@@ -1,8 +1,15 @@
 # FloodHospitalization
-Here are core codes of study:
-Yang, Z., Huang, W., McKenzie, J. E., Xu, R., Yu, P., Wu, Y., Liu, Y., Wen, B., Zhang, Y., Yu, W., Ye, T., Zhang, Y., Ju, K., Hales, S., Coelho, M. de S. Z. S., Matus, P., Tantrakarnapa, K., Guo, Y. L., Kliengchuay, W., … Li, S. (2025). Hospitalization risks associated with floods in a multi-country study. Nature Water, 1–10. https://doi.org/10.1038/s44221-025-00425-8
 
-**Interactive summary:** explore the study's results on the web at https://zhengyueddy.github.io/FloodHospitalization/
+[![After the Flood: interactive summary of the study](assets/preview.png)](https://zhengyueddy.github.io/FloodHospitalization/)
+
+**Key finding:** Across 747 communities in eight countries and territories (2000–2019), floods were associated with a 26% higher risk of all-cause hospitalization (cumulative RR 1.26, 95% CI 1.15–1.38) over the 210 days after exposure.
+
+**Interactive summary:** explore the results by day, illness and place at https://zhengyueddy.github.io/FloodHospitalization/
+
+**Cite:** use the "Cite this repository" button on the right, or the reference below.
+
+Here are core codes of study:
+Yang, Z., Huang, W., McKenzie, J. E., Xu, R., Yu, P., Wu, Y., Liu, Y., Wen, B., Zhang, Y., Yu, W., Ye, T., Zhang, Y., Ju, K., Hales, S., Coelho, M. de S. Z. S., Matus, P., Tantrakarnapa, K., Guo, Y. L., Kliengchuay, W., … Li, S. (2025). Hospitalization risks associated with floods in a multi-country study. Nature Water, 3(5), 561–570. https://doi.org/10.1038/s44221-025-00425-8
 
 # Relevant studies
 - Mortality risks associated with floods in 761 communities worldwide: Time series study. BMJ, e075081. https://doi.org/10.1136/bmj-2023-075081

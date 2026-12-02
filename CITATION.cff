@@ -1,0 +1,96 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "FloodHospitalization: code for Hospitalization risks associated with floods in a multi-country study"
+type: software
+authors:
+  - given-names: "Zhengyu"
+    family-names: "Yang"
+    orcid: "https://orcid.org/0000-0001-7291-4475"
+repository-code: "https://github.com/ZhengyuEddy/FloodHospitalization"
+url: "https://zhengyueddy.github.io/FloodHospitalization/"
+keywords:
+  - floods
+  - hospitalization
+  - climate change
+  - environmental epidemiology
+  - distributed lag non-linear model
+  - multi-country study
+preferred-citation:
+  type: article
+  title: "Hospitalization risks associated with floods in a multi-country study"
+  journal: "Nature Water"
+  volume: 3
+  issue: 5
+  start: 561
+  end: 570
+  year: 2025
+  doi: "10.1038/s44221-025-00425-8"
+  url: "https://doi.org/10.1038/s44221-025-00425-8"
+  authors:
+    - given-names: "Zhengyu"
+      family-names: "Yang"
+      orcid: "https://orcid.org/0000-0001-7291-4475"
+    - given-names: "Wenzhong"
+      family-names: "Huang"
+      orcid: "https://orcid.org/0000-0001-8871-1947"
+    - given-names: "Joanne E."
+      family-names: "McKenzie"
+    - given-names: "Rongbin"
+      family-names: "Xu"
+      orcid: "https://orcid.org/0000-0003-1906-8614"
+    - given-names: "Pei"
+      family-names: "Yu"
+      orcid: "https://orcid.org/0000-0002-7485-1751"
+    - given-names: "Yao"
+      family-names: "Wu"
+      orcid: "https://orcid.org/0000-0002-8105-0522"
+    - given-names: "Yanming"
+      family-names: "Liu"
+      orcid: "https://orcid.org/0000-0001-8599-7118"
+    - given-names: "Bo"
+      family-names: "Wen"
+      orcid: "https://orcid.org/0000-0001-8379-1730"
+    - given-names: "Yiwen"
+      family-names: "Zhang"
+      orcid: "https://orcid.org/0000-0001-9570-4147"
+    - given-names: "Wenhua"
+      family-names: "Yu"
+      orcid: "https://orcid.org/0000-0002-4733-8610"
+    - given-names: "Tingting"
+      family-names: "Ye"
+      orcid: "https://orcid.org/0000-0001-5405-7051"
+    - given-names: "Yuxi"
+      family-names: "Zhang"
+      orcid: "https://orcid.org/0000-0002-0176-7620"
+    - given-names: "Ke"
+      family-names: "Ju"
+    - given-names: "Simon"
+      family-names: "Hales"
+      orcid: "https://orcid.org/0000-0002-4529-7595"
+    - given-names: "Micheline de Sousa Zanotti Staglior"
+      family-names: "Coelho"
+      orcid: "https://orcid.org/0000-0002-9732-1278"
+    - given-names: "Patricia"
+      family-names: "Matus"
+      orcid: "https://orcid.org/0000-0003-1844-6564"
+    - given-names: "Kraichat"
+      family-names: "Tantrakarnapa"
+      orcid: "https://orcid.org/0000-0003-1943-6202"
+    - given-names: "Yue Leon"
+      family-names: "Guo"
+      orcid: "https://orcid.org/0000-0002-8530-4809"
+    - given-names: "Wissanupong"
+      family-names: "Kliengchuay"
+    - given-names: "Eric"
+      family-names: "Lavigne"
+    - given-names: "Dung"
+      family-names: "Phung"
+      orcid: "https://orcid.org/0000-0002-1615-3234"
+    - given-names: "Paulo Hilario Nascimento"
+      family-names: "Saldiva"
+    - given-names: "Yuming"
+      family-names: "Guo"
+      orcid: "https://orcid.org/0000-0002-1766-6592"
+    - given-names: "Shanshan"
+      family-names: "Li"
+      orcid: "https://orcid.org/0000-0002-9021-8470"
